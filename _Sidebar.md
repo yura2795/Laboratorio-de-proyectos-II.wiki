@@ -1,7 +1,10 @@
 * Diseño de Hardware
-  1. Medidor de ritmo respiratorio
-  1. Estetoscopio
+  
+   [i. Medidor de ritmo respiratorio](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Medidor-de-ritmo-respiratorio)
+
+   [ii. Estetoscopio](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Estetoscopio)
 
 * Diseño de Software
+
   1. Código del microprocesador DEMOQE128
   1. Interfaz de usuario en lenguaje de alto nivel (Processing)
