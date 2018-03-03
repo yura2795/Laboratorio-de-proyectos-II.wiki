@@ -1,12 +1,36 @@
 ## Descripción general
 
+Una respuesta fisiológica natural de una persona que miente es el aumento del ritmo respiratorio, de manera que éste constituye una variable de interés en un estudio de poigrafía.
+
 A fin de medir el ritmo respiratorio del individuo sometido al polígrafo, se emplea un sensor de temperatura lineal LM35. El sensor se coloca cerca de los orificios nasales o bucales del sujeto de suerte tal que con cada exhalación se produzca un aumento de voltaje por temperatura, mientras que al exhalar el sensor se enfríe parcialmente de manera que se restablezca la salida original de voltaje. 
 
 
-![](http://www.trastejant.com/wp-content/uploads/2016/10/lm35-sensor.jpg)
-
 _Sensor de temperatura LM35_
 
-![](https://laredelectronica.com/774-large_default/tl082-amplificador-operacional-dual.jpg)
+## Circuito de acondicionamiento
+Puesto que el sensor de temperatura produce un voltaje DC de salida, para el acondicionamiento de la señal basta un amplificador en configuración no inversora junto con un filtro pasa bajas para limitar el ancho de banda del circuito.
 
-opamp
+
+_Circuito de acondicionamiento_
+
+El sensor LM35 produce una salida lineal de voltaje en función de la temperatura con una pendiente de 10 mV/°C. Por ejemplo, a temperatura ambiente de 25 °C la salida del sensor es de 250 mV. Empíricamente, se determinó que la respiración produce una deriva de entre 1°C y 2°C, es decir, la mayor salida de voltaje esperada con cada exhalación ronda los 270 mV. De acuerdo con estas medidas, se escogió un factor de ganancia de 6 V/V. Si se asume una temperatura máxima de 40 °C, a la cual le corresponde una salida de 400 mV, el amplificador tendrá un voltaje de salida comprendido en el rango de 1,5 V y 2,4 V, inferior al límite superior de 3 V impuesto por las características del DEMOQE.
+
+En la práctica, se utilizó un amplificador TL082, con resistencias de 510 kΩ y 100 kΩ para el amplificador no inversor, de forma que la ganancia resulta:
+
+_Diagrama de pines del amplificador operacional TL082_
+
+(Ecuacion ganancia)
+
+Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pasivo pasa bajas de primer orden a la salida del amplificador no inversor. Al escoger una resistencia de 16 kΩ y un capacitor de 10 nF se obtiene una frecuencia de corte dada como:
+
+(Ecuacion frecuencia de corte)
+
+Con el objetivo de evaluar el funcionamiento del circuito, se realizó un barrido de frecuencias con una entrada sinusoidal de amplitud fija en 200 mV pico. Es importante añadir que a la entrada se añadió un nivel DC para evitar la saturación del amplificador a 0 V durante cada ciclo negativo. A continuación se reconstruye la respuesta en frecuencia del circuito de acondicionamiento.
+
+(Tabla - frecuencias)
+
+_Respuesta en frecuencia del circuito práctico de acondicionamiento_
+
+La siguiente figura permite comparar el desempeño del circuito con respecto a la respuesta obtenida por medio de la simulación del circuito en NI Multisim.
+
+_Diagrama de Bode obtenido vía simulación en NI Multsisim_
