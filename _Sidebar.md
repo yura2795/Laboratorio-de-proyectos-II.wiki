@@ -1,5 +1,5 @@
 * Diseño de Hardware
-  1. Medidor de ritmo respiratoio
+  1. Medidor de ritmo respiratorio
   1. Estetoscopio
 
 * Diseño de Software
