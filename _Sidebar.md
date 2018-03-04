@@ -6,5 +6,5 @@
 
 * Diseño de Software
 
-  1. Código del microprocesador DEMOQE128
+  [1. Código del microprocesador DEMOQE128]
   1. Interfaz de usuario en lenguaje de alto nivel (Processing)
