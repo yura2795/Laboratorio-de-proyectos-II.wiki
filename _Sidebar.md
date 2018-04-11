@@ -10,4 +10,4 @@
 
   [2. Interfaz de usuario en lenguaje de alto nivel (Processing)](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
 
- [3. Protocolo](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
+  [3. Protocolo](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
