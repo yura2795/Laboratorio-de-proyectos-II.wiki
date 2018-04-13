@@ -1,6 +1,6 @@
 **Diseño de Hardware**
 
-* Visión general
+* [Visión general](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Visi%C3%B3n-general)
 
 * Canales de adquisición
 
