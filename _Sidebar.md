@@ -10,7 +10,7 @@
 
    [iii. Sensor de resistencia galvánica de la piel](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Sensor-de-resistencia-galv%C3%A1nica-de-la-piel-(GSR))
 
-* Protección contra sobrevoltaje
+* [Protección contra sobrevoltaje](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Protecci%C3%B3n-contra-sobrevoltaje)
 
 
 **Diseño de Software**
