@@ -2,7 +2,7 @@ El protocolo utilizado consta de una cabecera en donde se indican el número de 
 
 En el caso del proyecto actual el protocolo se implemento de la siguiente manera: 
 
-1. 0xFN- Encabezado, para reconocer cuando comienza la comunicación, donde N se corresponde al número de canales a partir de 0 (N=0,1,2...), es decir para tres canales N=3
+1. 0xFN- Encabezado, para reconocer cuando comienza la comunicación, donde N se corresponde al número de canales a partir de 0 (N=0,1,2...), es decir para tres canales N=2
 
 2. 
 
