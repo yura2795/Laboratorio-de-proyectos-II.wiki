@@ -4,7 +4,7 @@
 
    [ii. Estetoscopio](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Estetoscopio)
 
-   [iii. Sensor de resistencia galvánica de la piel]
+   [iii. Sensor de resistencia galvánica de la piel](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Sensor-de-resistencia-galv%C3%A1nica-de-la-piel-(GSR))
 
 * Diseño de Software
 
