@@ -1,6 +1,6 @@
 Para realizar la comunicación serial entre el DEMOQE128 y la computadora, se utilizó el programa code warrior.
 
-En el nuevo proyecto, haciendo uso de processor expert, se programaron los archivos main.c, events.c y events.h subidos al respositorio
+Al crear un nuevo proyecto, haciendo uso de processor expert, se programaron los archivos main.c, events.c y events.h subidos al respositorio
 
 **Events.c**
 
@@ -38,6 +38,15 @@ A continuación, se inicializa con 0 una variable auxiliar _m_ y la variable _es
 •	Si el estado es igual a medir: se toma el valor obtenido del puerto, en este caso el del PTA0 para la primera señal analógica, PTA1 para la segunda señal analógica y PTA6 para la tercera señal analógica y se guardan en la variables de 16 bits iADC, iADC2 e iADC3. A estas variables se le aplican una serie de máscaras y shifteos para obtener la información en la forma del protocolo establecido y se divide la información en dos bytes que posteriormente son guardados en el arreglo junto con la cabecera que indica el numero de canales analógicos enviados. Finalmente, se cambia el estado a enviar
 
 •	Si el estado es igual a enviar: se transmite el bloque de información con la función SendBlock y se cambia nuevamente el estado a esperar
+
+En la siguiente imagen adjunta se puede observar el diagrama de pines del microcontrolador utilizado.
+
+![Esquemático DEMOQE128](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Esquem%C3%A1tico%20DEMOQE128.jpg)
+
+Por último el proyecto de code warrior programado puede ser visualizado en el siguiente link:[Code warrior](https://github.com/yura2795/Laboratorio-de-proyectos-II/tree/master/SOFTWARE/Code%20Warrior/Comunicacion_Serial)
+
+Nota: Dentro de la carpeta Source del proyecto se encuentras los archivos main.c, events.c y events.h 
+
 
 
 
