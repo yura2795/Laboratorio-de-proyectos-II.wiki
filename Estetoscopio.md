@@ -32,4 +32,5 @@ A continuación, se muestran los resultados del barrido de frecuencias realizado
 
 (Bode del microfono)
 
+Asimismo, por medio de la figura siguiente se puede comparar el resultado experimental obtenido con la simulación del circuito de acondicionamiento simulado en NI Mutisim
 
