@@ -1,15 +1,20 @@
-* Diseño de Hardware
-  
+**Diseño de Hardware**
+  * Visión general
+
+  * Canales de adquisición
+
    [i. Medidor de ritmo respiratorio](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Medidor-de-ritmo-respiratorio)
 
    [ii. Estetoscopio](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Estetoscopio)
 
    [iii. Sensor de resistencia galvánica de la piel](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Sensor-de-resistencia-galv%C3%A1nica-de-la-piel-(GSR))
 
-* Diseño de Software
+  * Protección contra sobrevoltaje
 
-  [1. Código del microprocesador DEMOQE128](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/C%C3%B3digo-del-microprocesador-DEMOQE128)
+**Diseño de Software**
 
-  [2. Interfaz de usuario en lenguaje de alto nivel (Processing)](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
+  [i. Código del microprocesador DEMOQE128](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/C%C3%B3digo-del-microprocesador-DEMOQE128)
 
-  [3. Protocolo](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Protocolo)
+  [ii. Interfaz de usuario en lenguaje de alto nivel (Processing)](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
+
+  [iii. Protocolo](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Protocolo)
