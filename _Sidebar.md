@@ -15,8 +15,8 @@
 
 **Diseño de Software**
 
-  [i. Código del microprocesador DEMOQE128](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/C%C3%B3digo-del-microprocesador-DEMOQE128)
+   [i. Código del microprocesador DEMOQE128](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/C%C3%B3digo-del-microprocesador-DEMOQE128)
 
-  [ii. Interfaz de usuario en lenguaje de alto nivel (Processing)](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
+   [ii. Interfaz de usuario en lenguaje de alto nivel (Processing)](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Interfaz-de-usuario-en-lenguaje-de-alto-nivel-(Processing))
 
-  [iii. Protocolo](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Protocolo)
+   [iii. Protocolo](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Protocolo)
