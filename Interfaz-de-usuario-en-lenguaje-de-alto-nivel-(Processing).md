@@ -1,4 +1,4 @@
-Se hizo uso del Processing para la realización de la interfaz del proyecto.Esta interfaz permite observar a tiempo real las señales analógicas proveniente de los tres sensores utilizados para el  polígrafo:  
+Se hizo uso del Processing para la realización de la interfaz del proyecto. Esta interfaz permite observar a tiempo real las señales analógicas proveniente de los tres sensores utilizados para el  polígrafo:  
 
 * Sensor de temperatura: para medir la respiración de la persona entrevistada
 * Micrófono: utilizado para crear una especie de estetoscopio que permita visualizar las pulsaciones por minutos de una persona, y según la cantidad de picos detectados en un tiempo finito determinar si la persona esta o no mintiendo
@@ -28,7 +28,7 @@ Si se lee del puerto la cabecera correspondiente (en este caso -14), se toman lo
 
 **void grid()**
 
-Se crearon tres funciones similares que permiten graficar sobre la pantalla de la interfaz, las grillas con sus respectivas escalas, sobre las se vuelca la nformación de cada buffer.
+Se crearon tres funciones similares que permiten graficar sobre la pantalla de la interfaz, las grillas con sus respectivas escalas, sobre las se vuelca la información de cada buffer.
 
 A continuación se encuentra un link con el código completo realizado para la interfaz:
 
