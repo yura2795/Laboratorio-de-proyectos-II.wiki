@@ -10,4 +10,4 @@ En el caso del proyecto actual el protocolo se implemento de la siguiente manera
 
 4.
 
-5.
+Donde Di (con i= 1,2,3,4,5 o 6) corresponde a cada canal digital, y Aj (con j=1,2 o 3) corresponde a cada bit del par de byte que constituyen cada uno de los canales anlógicos
