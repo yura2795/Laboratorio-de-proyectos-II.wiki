@@ -1,7 +1,8 @@
 **Diseño de Hardware**
-  * Visión general
 
-  * Canales de adquisición
+* Visión general
+
+* Canales de adquisición
 
    [i. Medidor de ritmo respiratorio](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Medidor-de-ritmo-respiratorio)
 
@@ -9,7 +10,8 @@
 
    [iii. Sensor de resistencia galvánica de la piel](https://github.com/yura2795/Laboratorio-de-proyectos-II/wiki/Sensor-de-resistencia-galv%C3%A1nica-de-la-piel-(GSR))
 
-  * Protección contra sobrevoltaje
+* Protección contra sobrevoltaje
+
 
 **Diseño de Software**
 
