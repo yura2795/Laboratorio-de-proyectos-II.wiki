@@ -43,7 +43,8 @@ En la siguiente imagen adjunta se puede observar el diagrama de pines del microc
 
 ![Esquemático DEMOQE128](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Esquem%C3%A1tico%20DEMOQE128.jpg)
 
-Por último el proyecto de code warrior programado puede ser visualizado en el siguiente link:[Code warrior](https://github.com/yura2795/Laboratorio-de-proyectos-II/tree/master/SOFTWARE/Code%20Warrior/Comunicacion_Serial)
+Por último el proyecto de code warrior programado puede ser visualizado en el siguiente link:
+[Code warrior](https://github.com/yura2795/Laboratorio-de-proyectos-II/tree/master/SOFTWARE/Code%20Warrior/Comunicacion_Serial)
 
 Nota: Dentro de la carpeta Source del proyecto se encuentras los archivos main.c, events.c y events.h 
 
