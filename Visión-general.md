@@ -11,11 +11,19 @@ En la siguiente figura se muestra el cableado del polígrafo sobre la placa de p
 (Foto protoboard) 
 
 Amarillo: Conexión a fuente de voltaje
+
 Rojo: Fuente de voltaje regulada (5 V)
+
 Negro: Tierra (GND)
+
 Azul: Canal 1 (Sensor de respiración)
+
 Naranja: Canal 2 (Estetoscopio)
+
 Marrón: Canal 3 (Medidor de resistencia galvánica de la piel)
+
 Morado: Voltaje de referencia para comparador (1,56 V)
+
 Blanco: Indicador de nivel de GSR (salida digital)
+
 Verde: Protección contra sobrevoltaje
