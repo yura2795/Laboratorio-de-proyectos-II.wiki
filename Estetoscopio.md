@@ -18,9 +18,15 @@ De la misma manera, utilizando la operación matemática de transformada rápida
 
 _Espectro frecuencial de la señal fonocardiográfica_
 
-Ahora bien, para poder introducir la señal del micrófono al microcontrolador, la señal de voltaje debe ser unipolar. En este sentido, para convertir el voltaje del electret en una señal sin componentes negativas, así como también amplificarla y limitar su ancho de banda, se diseñó el siguiente circuito:
+## Circuito de acondicionamiento
+
+Si bien es cierto que el micrófono electret permite obtener una señal clara que permite caracterizar el ritmo cardíaco, el voltaje de salida debe ser acondicionado antes de ser digitalizado. Ahora bien, para poder introducir la señal del micrófono al microcontrolador, la señal de voltaje debe ser unipolar. En este sentido, para convertir el voltaje del electret en una señal sin componentes negativas, así como también amplificarla y limitar su ancho de banda, se diseñó el siguiente circuito:
 
 (Circuito electret)
+
+Puesto que una función fundamental del canal de acondicionamiento consiste en la polarización de la señal con un nivel DC, y que además en el proyecto solo se empleó una alimentación entre 0 V y 5 V, es conveniente utilizar un amplificador single supply, de forma tal que se escogió uno de los amplificadores operacionales disponibles en el integrado LM324.
+
+Integrado Lm324
 
 La fuente de voltaje del circuito consiste en la salida del micrófono electret. Éste debe ser polarizado para su funcionamiento, por lo que es colocado a la fuente de alimentación de 5 V con una resistencia de 2,2 kΩ. Para suprimir el voltaje DC de polarización, se agrega un capacitor electrolítico de 10 uF. 
 
