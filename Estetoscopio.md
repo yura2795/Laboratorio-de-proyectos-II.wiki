@@ -4,7 +4,7 @@ Un parámetro fisiológico estudiado en un análisis poligráfico es el ritmo ca
 
 Puesto que la variable de interés consiste básicamente en el número de pulsaciones por minuto del individuo, se reemplaza la señal electrocardiográfica por una señal fonocardiográfica, cuya circuitería de adquisición es mucho más simple que un ECG. En este caso, el estetoscopio está constituido por un micrófono electret, acompañado de un circuito simple de amplificación.
 
-_Micrófono electret, y modelo equivalente con circuito de polarización_ 
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/220px-Electret_condenser_microphone_schematic.png)
 
 ## Señal fonocardiográfica
 
@@ -26,7 +26,7 @@ Si bien es cierto que el micrófono electret permite obtener una señal clara qu
 
 Puesto que una función fundamental del canal de acondicionamiento consiste en la polarización de la señal con un nivel DC, y que además en el proyecto solo se empleó una alimentación entre 0 V y 5 V, es conveniente utilizar un amplificador single supply, de forma tal que se escogió uno de los amplificadores operacionales disponibles en el integrado LM324.
 
-Integrado Lm324
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/amplificador-operacional-lm324.jpg)
 
 La fuente de voltaje del circuito consiste en la salida del micrófono electret. Éste debe ser polarizado para su funcionamiento, por lo que es colocado a la fuente de alimentación de 5 V con una resistencia de 2,2 kΩ. Para suprimir el voltaje DC de polarización, se agrega un capacitor electrolítico de 10 uF. 
 
@@ -36,7 +36,7 @@ El circuito amplificador consiste en un filtro activo de ganancia 6,1. Para el f
 
 A continuación, se muestran los resultados del barrido de frecuencias realizado al circuito para verificar su funcionamiento.
 
-(Bode del microfono)
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/tabla_electret.png)
 
-Asimismo, por medio de la figura siguiente se puede comparar el resultado experimental obtenido con la simulación del circuito de acondicionamiento simulado en NI Mutisim
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Bode_electret.png)
 
