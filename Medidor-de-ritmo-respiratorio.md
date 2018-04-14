@@ -24,10 +24,6 @@ Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pa
 
 Con el objetivo de evaluar el funcionamiento del circuito, se realizó un barrido de frecuencias con una entrada sinusoidal de amplitud fija en 200 mV pico. Es importante añadir que a la entrada se añadió un nivel DC para evitar la saturación del amplificador a 0 V durante cada ciclo negativo. A continuación se reconstruye la respuesta en frecuencia del circuito de acondicionamiento.
 
-(Tabla - frecuencias)
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/tabla_lm35.png)
 
-_Respuesta en frecuencia del circuito práctico de acondicionamiento_
-
-La siguiente figura permite comparar el desempeño del circuito con respecto a la respuesta obtenida por medio de la simulación del circuito en NI Multisim.
-
-_Diagrama de Bode obtenido vía simulación en NI Multsim_
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Bode_lm35.png)
