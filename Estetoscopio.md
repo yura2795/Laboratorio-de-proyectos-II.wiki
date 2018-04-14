@@ -12,11 +12,11 @@ Antes de proceder con el diseño del circuito de acondicionamiento, fue necesari
 
 Para que el micrófono pueda funcionar, es necesario montar un pequeño circuito de polarización formado por una resistencia conectada a una fuente de voltaje de 3 V a 10 V, y un capacitor de salida que permite filtrar parte de la componente DC de polarización. En el proyecto, se utilizó una resistencia de 2,2 kΩ y un capacitor electrolítico de 10 uF. Con estos elementos, el micrófono ubicado sin hacer mucha presión sobre el cuello del sujeto produce una señal de 500 mV pico – pico, constituida por una porción AC negativa entre -200 mV y 0 mV, y una sección positiva con un pico máximo ubicado entre los 0 mV y 300 mV. 
 
-_Forma de onda de la señal fonocardiográfica_
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/WIN_20180302_085941.JPG)
 
 De la misma manera, utilizando la operación matemática de transformada rápida de Fourier (FFT), se observó el contenido espectral de la señal para obtener información acerca de las frecuencias de interés. Como puede observarse en la figura, la mayor densidad espectral se ubica en las franjas inferiores a los 30 Hz.
 
-_Espectro frecuencial de la señal fonocardiográfica_
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/WIN_20180302_085702.JPG)
 
 ## Circuito de acondicionamiento
 
