@@ -4,7 +4,9 @@ El polígrafo se encuentra constituido por tres dispositivos: un estetoscopio, u
 
 Cada uno de los canales de adquisición acondicionan las señales de salida de cada uno de los sensores antes de introducirlas al microprocesador DEMOQE128, que actúa como puente entre el hardware y la interfaz de alto nivel desarrollada en Processing. 
 
- (foto demoqe)
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/500px-DEMOQE128%2BMC9S08QE128.png)
+
+_Módulo de desarrollo DEMOQE128_
 
 En la siguiente figura se muestra el cableado del polígrafo sobre la placa de pruebas, junto con una leyenda para facilitar la comprensión del cableado.
 
