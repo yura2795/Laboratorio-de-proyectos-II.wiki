@@ -23,7 +23,7 @@ En la práctica, se utilizó un amplificador TL082, con resistencias de 56 kΩ 
 
 _Diagrama de pines del TL082_
 
-Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pasivo pasa bajas de primer orden a la salida del amplificador no inversor. Al escoger una resistencia de 16 kΩ y un capacitor de 10 nF se obtiene una frecuencia de corte de 994,72 Hz
+Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pasivo pasa bajas de primer orden a la salida del amplificador no inversor. Al escoger una resistencia de 15 kΩ y un capacitor de 10 nF se obtiene una frecuencia de corte de 994,72 Hz
 
 Con el objetivo de evaluar el funcionamiento del circuito, se realizó un barrido de frecuencias con una entrada sinusoidal de amplitud fija en 200 mV pico. Es importante añadir que a la entrada se añadió un nivel DC para evitar la saturación del amplificador a 0 V durante cada ciclo negativo. A continuación se reconstruye la respuesta en frecuencia del circuito de acondicionamiento.
 
