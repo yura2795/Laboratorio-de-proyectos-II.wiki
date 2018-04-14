@@ -30,7 +30,7 @@ Si bien es cierto que el micrófono electret permite obtener una señal clara qu
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Electret.png)
 
-_Circuito de acondicionamiento para micrófono electret_
+_Circuito de acondicionamiento_
 
 Puesto que una función fundamental del canal de acondicionamiento consiste en la polarización de la señal con un nivel DC, y que además en el proyecto solo se empleó una alimentación entre 0 V y 5 V, es conveniente utilizar un amplificador single supply, de forma tal que se escogió uno de los amplificadores operacionales disponibles en el integrado LM324.
 
