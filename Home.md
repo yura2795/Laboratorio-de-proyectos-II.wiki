@@ -1,3 +1,5 @@
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/WIN_20180411_114140.JPG)
+
 _**Autores**: Yuraily Bermejo (13-10142) - Jaime Villegas (13-11493)_
 
 _**Profesor**: Novel Certad_
