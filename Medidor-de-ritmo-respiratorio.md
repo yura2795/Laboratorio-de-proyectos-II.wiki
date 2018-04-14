@@ -11,6 +11,7 @@ _Sensor de temperatura LM35_
 ## Circuito de acondicionamiento
 Puesto que el sensor de temperatura produce un voltaje DC de salida, para el acondicionamiento de la señal basta un amplificador en configuración no inversora junto con un filtro pasa bajas para limitar el ancho de banda del circuito.
 
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Sensor%20de%20respiraci%C3%B3n.png)
 
 _Circuito de acondicionamiento_
 
@@ -32,4 +33,4 @@ _Barrido en frecuencias del circuito de acondicionamiento para sensor de tempera
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Bode_lm35.png)
 
-_Diagrama de Bode del circuito del circuito de acondicionamiento para sensor de temperatura_
+_Diagrama de Bode de magnitud del circuito del circuito de acondicionamiento para sensor de temperatura_
