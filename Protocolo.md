@@ -4,7 +4,7 @@ En el caso del proyecto actual el protocolo se implemento de la siguiente manera
 
 1. 0xFN- Encabezado, para reconocer cuando comienza la comunicación, donde N se corresponde al número de canales a partir de 0 (N=0,1,2...), es decir para tres canales N=2
 
-2. 
+2. ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/protocolo%20(canal1).jpg)
 
 3.
 
