@@ -4,8 +4,7 @@ Una respuesta fisiológica natural de una persona que miente es el aumento del r
 
 A fin de medir el ritmo respiratorio del individuo sometido al polígrafo, se emplea un sensor de temperatura lineal LM35. El sensor se coloca cerca de los orificios nasales o bucales del sujeto, colocando el sensor en el interior de una mascarilla, de suerte tal que con cada exhalación se produzca un aumento de voltaje por temperatura, mientras que al exhalar el sensor se enfríe parcialmente de manera que se restablezca la salida original de voltaje. 
 
-
-_Sensor de temperatura LM35_
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/sensor-lm35.jpg)
 
 ## Circuito de acondicionamiento
 Puesto que el sensor de temperatura produce un voltaje DC de salida, para el acondicionamiento de la señal basta un amplificador en configuración no inversora junto con un filtro pasa bajas para limitar el ancho de banda del circuito.
@@ -17,8 +16,7 @@ El sensor LM35 produce una salida lineal de voltaje en función de la temperatur
 
 En la práctica, se utilizó un amplificador TL082, con resistencias de 56 kΩ y 10 kΩ para el amplificador no inversor, de forma que la ganancia resulta con un factor de 6,6
 
-_Diagrama de pines del amplificador operacional TL082_
-
+https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Ext-2240-455.jpg
 
 Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pasivo pasa bajas de primer orden a la salida del amplificador no inversor. Al escoger una resistencia de 16 kΩ y un capacitor de 10 nF se obtiene una frecuencia de corte de 994,72 Hz
 
