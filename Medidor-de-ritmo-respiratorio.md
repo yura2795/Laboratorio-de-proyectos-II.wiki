@@ -6,6 +6,8 @@ A fin de medir el ritmo respiratorio del individuo sometido al polígrafo, se em
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/sensor-lm35.jpg)
 
+_Sensor de temperatura LM35_
+
 ## Circuito de acondicionamiento
 Puesto que el sensor de temperatura produce un voltaje DC de salida, para el acondicionamiento de la señal basta un amplificador en configuración no inversora junto con un filtro pasa bajas para limitar el ancho de banda del circuito.
 
@@ -17,6 +19,7 @@ El sensor LM35 produce una salida lineal de voltaje en función de la temperatur
 En la práctica, se utilizó un amplificador TL082, con resistencias de 56 kΩ y 10 kΩ para el amplificador no inversor, de forma que la ganancia resulta con un factor de 6,6
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Ext-2240-455.jpg)
+
 _Diagrama de pines del TL082_
 
 Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pasivo pasa bajas de primer orden a la salida del amplificador no inversor. Al escoger una resistencia de 16 kΩ y un capacitor de 10 nF se obtiene una frecuencia de corte de 994,72 Hz
@@ -24,7 +27,9 @@ Para limitar el ancho de banda del circuito, se agregó simplemente un filtro pa
 Con el objetivo de evaluar el funcionamiento del circuito, se realizó un barrido de frecuencias con una entrada sinusoidal de amplitud fija en 200 mV pico. Es importante añadir que a la entrada se añadió un nivel DC para evitar la saturación del amplificador a 0 V durante cada ciclo negativo. A continuación se reconstruye la respuesta en frecuencia del circuito de acondicionamiento.
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/tabla_lm35.png)
+
 _Barrido en frecuencias del circuito de acondicionamiento para sensor de temperatura_
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Bode_lm35.png)
-Diarama de Bode del circuito del circuito de acondicionamiento para sensor de temperatura
+
+_Diagrama de Bode del circuito del circuito de acondicionamiento para sensor de temperatura_
