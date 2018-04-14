@@ -36,6 +36,8 @@ Puesto que una función fundamental del canal de acondicionamiento consiste en l
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/amplificador-operacional-lm324.jpg)
 
+_Diagrama de pines del integrado LM324_
+
 La fuente de voltaje del circuito consiste en la salida del micrófono electret. Éste debe ser polarizado para su funcionamiento, por lo que es colocado a la fuente de alimentación de 5 V con una resistencia de 2,2 kΩ. Para suprimir el voltaje DC de polarización, se agrega un capacitor electrolítico de 10 uF. 
 
 Luego, se utiliza un divisor de voltaje con resistencias de 10 kΩ y 22 kΩ para producir un nivel DC de 1,56 V a partir de la fuente de alimentación. Nótese que la resistencia equivalente conformada por el paralelo de ambas resistencias, junto con el capacitor de 10 uF forman un primer filtro pasa-altas con una frecuencia de corte de 2,31 Hz. 
@@ -50,4 +52,4 @@ _Barrido en frecuencias del circuito de acondicionamiento del micrófono electre
 
 ![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/Bode_electret.png)
 
-Diagrama de Bode del circuito de acondicionamiento del micrófono electret
+_Diagrama de Bode de magnitud del circuito de acondicionamiento del micrófono electret_
