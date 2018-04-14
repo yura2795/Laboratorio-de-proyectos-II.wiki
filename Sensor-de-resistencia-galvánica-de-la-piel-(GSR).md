@@ -12,7 +12,7 @@ El medidor de sudoración consiste básicamente en un divisor de voltaje colocad
 
 En la rama inferior del divisor de voltaje, en paralelo con una de las resistencias, se conectan dos electrodos sobre los cuales el individuo bajo prueba colocará los dedos índice y medio. En la rama superior, se coloca una resistencia en paralelo con un condensador para filtrar parte del ruido presente en la señal de voltaje. Las resistencias se escogieron con un valor de 100 kΩ pues previo al diseño del circuito se demostró empíricamente que la resistencia eléctrica promedio entre el dedo índice y medio posee el mismo orden de magnitud. Si se denomina Rs la resistencia efectiva de la piel, el voltaje de salida vendrá dado por la siguiente expresión:
 
- (Ecuación de voltaje con resistencia de la piel)
+![](https://github.com/yura2795/Laboratorio-de-proyectos-II/blob/master/IMAGENES/ecuacion_rs.png)
 
 Nótese que si la resistencia de la piel disminuye, el factor del divisor de voltaje se hará más pequeño y, por consiguiente, el voltaje de salida disminuye. Si el par de electrodos están en circuito abierto, el factor de división de voltaje es de 0,5, de manera que el voltaje de salida es de 2,5 V. Por otro lado, al colocar ambos dedos con la piel seca, la salida de voltaje disminuye a un rango comprendido entre los 2,2 V y 2,3 V. Cuando la persona empieza a transpirar, la resistencia de la piel disminuye, y también lo hace el voltaje de salida. Con la piel húmeda, se verificó que el voltaje de salida se encuentra alrededor de los 2 V. 
 
